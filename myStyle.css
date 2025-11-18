@@ -1,0 +1,80 @@
+<style>
+header {
+    background-color: rgb(204, 69, 69);
+    text-align: center;
+    padding: 30px;
+    font-family: "Georgia";
+    padding-top: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-left: 40px;   
+  }
+  
+#headertext {
+  color: rgb(255, 255, 255);
+  text-align: center;
+}
+
+body {
+    background-color: rgb(252, 139, 87);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+
+    nav {
+        text-align: center;
+        color: black;
+        padding: 10px;
+        background-color: rgb(226, 96, 96);
+        margin: 5px;
+    }
+    
+    nav a {
+        padding: 10px;
+        color: black;
+        text-decoration: none;
+        transition: ease-in-out red;
+    }
+
+    #home {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        margin: 20px;
+        background-color: rgb(230, 96, 96);
+        line-height: 40px;
+    }
+
+    #about {
+        background-color: rgb(230, 96, 96);
+        margin: 20px;
+        margin-top: 5px;
+        line-height: 50px;
+    }
+
+    #projects {
+        background-color: rgb(230, 96, 96);
+        margin: 20px;
+        line-height: 40px;
+    }
+
+    #contact {
+        background-color: rgb(230, 96, 96);
+        margin: 20px;
+        line-height: ;
+    }
+
+    footer {
+        background-color: rgb(214, 96, 96);
+        color: white;
+        text-align: center;
+        padding: 5px;
+    }
+
+    footer p {
+        font-size: smaller;
+    }
+</style>
